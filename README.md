@@ -21,7 +21,7 @@ This repository contains everything needed to run Pintos inside a container.
 Download the official Pintos source code:
 
 ```bash
-wget https://web.stanford.edu/class/cs140/projects/pintos/pintos.tar.gz`
+wget https://web.stanford.edu/class/cs140/projects/pintos/pintos.tar.gz
 ```
 
 > Alternatively, you may use the Pintos fork provided by **PKU-OS**.
