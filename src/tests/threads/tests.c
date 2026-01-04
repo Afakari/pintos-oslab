@@ -13,6 +13,8 @@ static const struct test tests[] =
   {
     {"alarm-single", test_alarm_single},
     {"alarm-multiple", test_alarm_multiple},
+    {"new-alarm-order", test_new_alarm_order},
+    {"new-alarm-simultaneous", test_new_alarm_simultaneous},
     {"alarm-simultaneous", test_alarm_simultaneous},
     {"alarm-priority", test_alarm_priority},
     {"alarm-zero", test_alarm_zero},
